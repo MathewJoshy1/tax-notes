@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Income Tax — Study Notes</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="topbar-row">
+    <span class="topbar-title">📚 Income Tax Notes</span>
+    <div style="display:flex;align-items:center;gap:10px;">
+      <span class="topbar-badge">Exam Ready</span>
+      <button id="themeToggle" style="background:none;border:none;font-size:16px;cursor:pointer;" aria-label="Toggle dark mode">🌙</button>
+    </div>
+  </div>
+  <div class="search-wrap">
+    <svg class="search-icon" width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+      <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+    </svg>
+    <input class="search-input" type="search" id="searchInput" placeholder="Search topics, keywords, sections…" autocomplete="off">
+  </div>
+  <div id="search-results-count"></div>
+</div>
+
+<!-- NAV PILLS -->
+<div class="nav-scroll">
+  <a href="#home" class="nav-pill active" data-section="home">🏠 Home</a>
+  <a href="#unit1" class="nav-pill" data-section="unit1">📘 Unit 1</a>
+  <a href="#unit2-status" class="nav-pill" data-section="unit2-status">📗 Res. Status</a>
+  <a href="#unit2-pan-tds" class="nav-pill" data-section="unit2-pan-tds">📙 PAN & TDS</a>
+  <a href="#unit3" class="nav-pill" data-section="unit3">📕 Scope</a>
+  <a href="#memory-tricks" class="nav-pill" data-section="memory-tricks">🧠 Memory</a>
+  <a href="#template-answers" class="nav-pill" data-section="template-answers">📝 Templates</a>
+  <a href="#math-shortcuts" class="nav-pill" data-section="math-shortcuts">🧮 Shortcuts</a>
+  <a href="#quick-revision" class="nav-pill" data-section="quick-revision">⚡ Revision</a>
+  <a href="#my-notes" class="nav-pill" data-section="my-notes">📝 My Notes</a>
+</div>
+
+<main class="main">
+
+<!-- NO RESULTS -->
+<div id="no-results">
+  <div class="nr-icon">🔍</div>
+  <p>No results found.<br>Try a different keyword.</p>
+</div>
+
+<!-- HOME -->
+<section id="home" class="section">
+  <div class="hero">
+    <h1>Income Tax<br>Complete Study Notes</h1>
+    <p>Exam-ready notes with tips, memory tricks & solved examples ✨</p>
+    <div class="hero-chips">
+      <a href="#unit1" class="hero-chip">📘 Unit 1</a>
+      <a href="#unit2-status" class="hero-chip">📗 Res. Status</a>
+      <a href="#unit2-pan-tds" class="hero-chip">📙 PAN & TDS</a>
+      <a href="#unit3" class="hero-chip">📕 Scope</a>
+      <a href="#memory-tricks" class="hero-chip">🧠 Memory</a>
+      <a href="#math-shortcuts" class="hero-chip">🧮 Shortcuts</a>
+      <a href="#quick-revision" class="hero-chip">⚡ Revision</a>
+    </div>
+  </div>
+
+  <div class="exam-tip">
+    <span class="exam-tip-icon">⚠️</span>
+    <div class="exam-tip-text"><strong>Key Exam Tip:</strong> Practice solving numerical problems step-by-step. Showing workings clearly fetches more marks!</div>
+  </div>
+
+  <div class="numbers-row">
+    <div class="num-card"><strong>298</strong><span>Sections in IT Act</span></div>
+    <div class="num-card"><strong>182</strong><span>Days for Resident</span></div>
+    <div class="num-card"><strong>730</strong><span>Days for ROR</span></div>
+    <div class="num-card"><strong>30%</strong><span>Highest slab</span></div>
+  </div>
+</section>
+
+<!-- UNIT 1 -->
+<section id="unit1" class="section searchable">
+  <div class="section-header">
+    <div class="section-icon" style="background:#eef0fd">📘</div>
+    <span class="section-title">Unit 1 — Introduction to Income Tax</span>
+  </div>
+
+  <div class="card">
+    <h3>What is Tax?</h3>
+    <p>Financial charge imposed by government on individuals, businesses, goods or services.</p>
+    <p><strong>Why Tax?</strong> → Generate revenue + Economic growth</p>
+  </div>
+
+  <div class="card">
+    <h3>Types of Tax</h3>
+    <ul>
+      <li><strong>Direct Tax:</strong> Incidence and implication on same person (e.g., Income Tax)</li>
+      <li><strong>Indirect Tax:</strong> Incidence and implication can be shifted (e.g., GST)</li>
+    </ul>
+  </div>
+
+  <div class="tip-box">
+    <span class="tip-icon">💡</span>
+    <div class="tip-text">
+      <strong>3 Lists of Constitution:</strong>
+      <ul>
+        <li>Union List → Income Tax → Central Government</li>
+        <li>State List → Property Tax → State Government</li>
+        <li>Concurrent List → Central & State Government both</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Components of Income Tax (5 Sources of Law)</h3>
+    <ol>
+      <li><strong>Income Tax Act 1961</strong> — Basic component — 298 Sections</li>
+      <li><strong>Finance Act</strong> → every year February 1</li>
+      <li><strong>Budget</strong> → Finance Bill → Finance Act (President signs → becomes Act) — used for Amendments</li>
+      <li><strong>Income Tax Rules</strong> → every year July 8, returns filed. Implementation procedures.</li>
+      <li><strong>Circulars and Notifications</strong> → Ministry of Finance → CBDT issues these</li>
+      <li><strong>Court Decisions</strong> → Supreme Court is apex court, decision is final</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h3>Income Tax Act 1961</h3>
+    <ul>
+      <li><strong>Section 1:</strong> Applies to whole of India including J&K</li>
+      <li><strong>Section 4 (Charging Section):</strong>
+        <ul>
+          <li>From whom? → "Persons"</li>
+          <li>Tax on what? → "Income"</li>
+          <li>How much? → "Rates prescribed in Finance Act"</li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Person — Sec 2(31)</h3>
+    <div class="chips">
+      <span class="chip">1. Individuals</span>
+      <span class="chip">2. HUF</span>
+      <span class="chip">3. Partnership Firm</span>
+      <span class="chip">4. Company</span>
+      <span class="chip">5. AOP</span>
+      <span class="chip">6. BOI</span>
+      <span class="chip">7. Local Authority</span>
+      <span class="chip">8. Artificial Juridical Persons</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Income</h3>
+    <ul>
+      <li>Regular receipts & Casual receipts (Salary = regular; Lottery = casual)</li>
+      <li>Revenue receipts (regular) + Capital receipts (non-recurring)</li>
+      <li>Net receipts taxed, not gross (e.g., ₹10cr revenue − ₹8cr expense = ₹2cr taxable)</li>
+    </ul>
+  </div>
+
+  <div class="tip-box">
+    <span class="tip-icon">💡</span>
+    <div class="tip-text">
+      <strong>5 Heads of Income:</strong>
+      <ul>
+        <li>Income from Salary</li>
+        <li>Income from House Property</li>
+        <li>Profit or Gains from Business/Profession (PGBP)</li>
+        <li>Capital Gain</li>
+        <li>Income from Other Sources</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Gross Total Income & Assessment</h3>
+    <p>Income from all 5 heads combined. After deductions (like 80C) → <strong>Total Income</strong> → tax levied on this.</p>
+    <p style="margin-top:8px"><strong>Previous Year (PY):</strong> Year income is EARNED (April–March).</p>
+    <p><strong>Assessment Year (AY):</strong> Year tax is PAID. Last date: 31st July.</p>
+    <p><em>Example: PY = 1/04/2025 to 31/03/2026. AY = 2026-27.</em></p>
+  </div>
+
+  <div class="tip-box">
+    <span class="tip-icon">💡</span>
+    <div class="tip-text"><strong>Previous Year = Financial Year = April to March (12 months)</strong></div>
+  </div>
+
+  <div class="card highlight">
+    <h3>Exceptions (PY = AY)</h3>
+    <ol>
+      <li>Person leaving India with no intention to return</li>
+      <li>Ship of non-resident carrying passengers/goods (must pay tax before leaving port)</li>
+      <li>Person transfers property to avoid tax</li>
+      <li>Discontinuation of business</li>
+      <li>Income of AOP/BOI taxed in PY if likely to be dissolved</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h3>Assessee — Sec 2(7)</h3>
+    <ul>
+      <li><strong>Ordinary Assessee:</strong> Tax/interest/fine payable</li>
+      <li><strong>Deemed Assessee:</strong> Pays tax for someone else (legal rep)</li>
+      <li><strong>Assessee in Default:</strong> Fails to pay statutory due</li>
+    </ul>
+  </div>
+
+  <div class="tip-box">
+    <span class="tip-icon">💡</span>
+    <div class="tip-text"><strong>Every assessee is a person but every person is not an assessee!</strong></div>
+  </div>
+
+  <div class="card">
+    <h3>Tax Rates — Below 60 Years</h3>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Total Income</th><th>Rate</th></tr>
+        <tr><td>Up to ₹2,50,000</td><td>NIL</td></tr>
+        <tr><td>₹2,50,000 – ₹5,00,000</td><td>5%</td></tr>
+        <tr><td>₹5,00,000 – ₹10,00,000</td><td>20%</td></tr>
+        <tr><td>Above ₹10,00,000</td><td>30%</td></tr>
+      </table>
+    </div>
+    <h4>Senior Citizens (60–80 years)</h4>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Total Income</th><th>Rate</th></tr>
+        <tr><td>Up to ₹3,00,000</td><td>NIL</td></tr>
+        <tr><td>₹3,00,000 – ₹5,00,000</td><td>5%</td></tr>
+        <tr><td>₹5,00,000 – ₹10,00,000</td><td>20%</td></tr>
+        <tr><td>Above ₹10,00,000</td><td>30%</td></tr>
+      </table>
+    </div>
+    <h4>Super Senior Citizens (Above 80)</h4>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Total Income</th><th>Rate</th></tr>
+        <tr><td>Up to ₹5,00,000</td><td>NIL</td></tr>
+        <tr><td>₹5,00,000 – ₹10,00,000</td><td>20%</td></tr>
+        <tr><td>Above ₹10,00,000</td><td>30%</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="solved-section-title">🧮 Solved Tax Calculations</div>
+  <div class="solved"><div class="q">Q: Income = ₹4,00,000</div><div class="a">✅ NIL on ₹2,50,000 → Balance ₹1,50,000 @ 5% = <strong>₹7,500</strong></div></div>
+  <div class="solved"><div class="q">Q: Income = ₹5,00,000</div><div class="a">✅ ₹2,50,000 @ 5% = ₹12,500. Rebate u/s 87A = −₹7,500 → Tax = <strong>₹0</strong></div></div>
+  <div class="solved"><div class="q">Q: Income = ₹6,00,000</div><div class="a">✅ ₹2,50,000@5% = ₹12,500 + ₹1,00,000@20% = ₹20,000 → Total = <strong>₹32,500</strong></div></div>
+  <div class="solved"><div class="q">Q: Income = ₹8,00,000</div><div class="a">✅ ₹2,50,000@5% = ₹12,500 + ₹3,00,000@20% = ₹60,000 → Total = <strong>₹72,500</strong></div></div>
+  <div class="solved"><div class="q">Q: Income = ₹12,00,000</div><div class="a">✅ ₹12,500 + ₹1,00,000 (20% of 5L) + ₹60,000 (30% of 2L) = <strong>₹1,72,500</strong></div></div>
+  <div class="solved"><div class="q">Q: Income = ₹15,00,000</div><div class="a">✅ ₹12,500 + ₹1,00,000 + ₹1,50,000 (30% of 5L) = <strong>₹2,62,500</strong></div></div>
+
+  <div class="card">
+    <h3>History of Income Tax</h3>
+    <ul>
+      <li><strong>1860:</strong> Introduced by James Wilson</li>
+      <li><strong>1886:</strong> First Separate Income Tax Act</li>
+      <li><strong>1918:</strong> New Act, introduced income classification</li>
+      <li><strong>1922:</strong> Income Tax Act 1922</li>
+      <li><strong>1961:</strong> Current Income Tax Act introduced</li>
+    </ul>
+  </div>
+</section>
+
+<!-- UNIT 2 - RESIDENTIAL STATUS -->
+<section id="unit2-status" class="section searchable">
+  <div class="section-header">
+    <div class="section-icon" style="background:#e8faf0">📗</div>
+    <span class="section-title">Unit 2 — Residential Status</span>
+  </div>
+
+  <div class="card highlight">
+    <h3>Key Principle</h3>
+    <p>Residential status is determined by stay in India in the <strong>Previous Year</strong>. It is NOT based on citizenship. Status may change year to year.</p>
+  </div>
+
+  <div class="card">
+    <h3>Determination of Residential Status</h3>
+    <p><strong>Condition 1 (Basic):</strong> In India in PY for 182 days or more.</p>
+    <p style="margin-top:8px"><strong>Condition 2 (Additional):</strong> In India during preceding 4 years for 365+ days AND in India for at least 60 days in PY.</p>
+  </div>
+
+  <div class="tip-box">
+    <span class="tip-icon">💡</span>
+    <div class="tip-text"><strong>182 days rule: Stayed ≥182 days in India in PY → Resident</strong></div>
+  </div>
+
+  <div class="card">
+    <h3>Special Cases — Only 182 Days Applies</h3>
+    <ol>
+      <li>Indian citizen who leaves India during PY as crew of Indian ship or for employment outside India.</li>
+      <li>Indian Citizen or Person of Indian Origin who was outside India and comes on a visit during PY.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h3>ROR vs RBNOR</h3>
+    <p>Resident is divided into 2 types:</p>
+    <p style="margin-top:6px">1. <strong>ROR</strong> — Resident and Ordinarily Resident</p>
+    <p>2. <strong>RBNOR</strong> — Resident But Not Ordinarily Resident</p>
+    <h4>To become ROR (must fulfil BOTH):</h4>
+    <ul>
+      <li>Resident in India at least 2 out of 10 previous years preceding PY.</li>
+      <li>In India for 730+ days during 7 previous years preceding PY.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Scope of Tax Liability</h3>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Scope</th><th>ROR</th><th>RBNOR</th><th>NR</th></tr>
+        <tr><td>Income received in India</td><td>✓</td><td>✓</td><td>✓</td></tr>
+        <tr><td>Income deemed received</td><td>✓</td><td>✓</td><td>✓</td></tr>
+        <tr><td>Income accrued in India</td><td>✓</td><td>✓</td><td>✓</td></tr>
+        <tr><td>Foreign Income (Indian controlled)</td><td>✓</td><td>✓</td><td>✗</td></tr>
+        <tr><td>Foreign Income (not taxable)</td><td>✓</td><td>✗</td><td>✗</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="tip-box">
+    <span class="tip-icon">💡</span>
+    <div class="tip-text"><strong>ROR = pays tax on GLOBAL income · RBNOR = Indian income only · NR = Indian income only</strong></div>
+  </div>
+
+  <div class="solved-section-title">🧮 Solved Residential Status Problems</div>
+  <div class="solved"><div class="q">Q1: Vaishav stays in India Apr 24, 2025 to Dec 31, 2025.</div><div class="a">✅ Apr(7)+May(31)+Jun(30)+Jul(31)+Aug(31)+Sep(30)+Oct(31)+Nov(30)+Dec(31) = 252 days ≥ 182 → <strong>Resident of India</strong></div></div>
+  <div class="solved"><div class="q">Q2: Mr. Cyril, Indian citizen working in Dubai, visited India Jun 1 to Dec 31, 2025.</div><div class="a">✅ Jun(30)+Jul(31)+Aug(31)+Sep(30)+Oct(31)+Nov(30)+Dec(31) = 214 days ≥ 182 → <strong>Resident of India</strong></div></div>
+  <div class="solved"><div class="q">Q3: Mr. Anandhu stayed 80 days in PY 2025-26 & 400 days in preceding 4 years.</div><div class="a">✅ Condition 2 fulfilled (365+ in preceding 4 yrs + 60+ in PY) → <strong>Resident of India</strong></div></div>
+  <div class="solved"><div class="q">Q4: Mr. George Kutty — PY(95), 24-25(120), 23-24(100), 22-23(80), 21-22(90).</div><div class="a">✅ Preceding 4 yrs = 120+100+80+90 = 390 ≥ 365. PY = 95 ≥ 60. Both parts of Condition 2 fulfilled → <strong>Resident of India</strong></div></div>
+  <div class="solved"><div class="q">Q5: Mr. Sibin left for London on 15 Mar 2016 for business. Returned 28 Dec 2025.</div><div class="a">✅ Days in PY 2025-26: Dec(28–31)=4 + Jan=31 + Feb=28 + Mar=31 = <strong>94 days</strong>.<br>Condition 1: 94 &lt; 182 → ✗<br>Condition 2: 94 ≥ 60 (Part B ✓) BUT preceding 4 years = 0 days &lt; 365 (Part A ✗) → Condition 2 fails<br>→ <strong>Non-Resident</strong></div></div>
+  <div class="solved"><div class="q">Q6: Mr. Roshan left India 1 Aug 2025, returned 15 Jan 2026.</div><div class="a">✅ Days in PY: Apr(30)+May(31)+Jun(30)+Jul(31)+Aug(1, departure day)=1 + Jan(15–31)=17+Feb(28)+Mar(31) = <strong>199 days ≥ 182 → Resident</strong>.<br>ROR/RBNOR: If first time resident in PY 2025-26 (i.e., not resident in 2 of last 10 PYs AND not 730 days in last 7 PYs) → <strong>RBNOR</strong>.</div></div>
+</section>
+
+<!-- UNIT 2 PAN & TDS -->
+<section id="unit2-pan-tds" class="section searchable">
+  <div class="section-header">
+    <div class="section-icon" style="background:#fff3e0">📙</div>
+    <span class="section-title">Unit 2 (Cont.) — PAN & TDS</span>
+  </div>
+
+  <div class="card">
+    <h3>PAN — Permanent Account Number</h3>
+    <ul>
+      <li>Unique identification link of assessee with Income Tax Department.</li>
+      <li>Has <strong>10 alpha-numeric characters.</strong></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>TDS — Tax Deducted at Source</h3>
+    <p>Tax is recovered in the previous year itself through TDS and Advance Tax.</p>
+    <ul style="margin-top:8px">
+      <li><strong>Deductor:</strong> Person who deducts TDS (Payer)</li>
+      <li><strong>Deductee:</strong> Person whose income is deducted (Payee)</li>
+    </ul>
+    <p style="margin-top:8px">TDS is deducted on: Salary, Interest, Rent, Commission, Contracted Payments, Lottery Winnings.</p>
+  </div>
+
+  <div class="tip-box">
+    <span class="tip-icon">💡</span>
+    <div class="tip-text"><strong>TDS is deducted FROM the payer, deposited with government</strong></div>
+  </div>
+
+  <div class="solved-section-title">🧮 Solved TDS Problems</div>
+  <div class="solved"><div class="q">Q1: Company pays salary ₹1,00,000. TDS rate 10%.</div><div class="a">✅ TDS = ₹10,000. Balance Salary = <strong>₹90,000</strong></div></div>
+  <div class="solved"><div class="q">Q2: FD ₹10,00,000. Interest = 20%. TDS = 10%.</div><div class="a">✅ Interest = ₹2,00,000. TDS = ₹20,000. Balance = <strong>₹1,80,000</strong></div></div>
+  <div class="solved"><div class="q">Q3: Rent ₹60,000/month. Annual rent ₹7,20,000. TDS 10%. Monthly TDS?</div><div class="a">✅ Monthly TDS = <strong>₹6,000</strong></div></div>
+
+  <div class="card">
+    <h3>Advance Tax</h3>
+    <p>Motto: <strong>"PAY AS YOU EARN"</strong></p>
+    <p>Required if estimated tax payable is ₹10,000 or more. Paid in installments.</p>
+    <div class="table-wrap" style="margin-top:10px">
+      <table>
+        <tr><th>Installment</th><th>Due Date</th><th>Cumulative %</th></tr>
+        <tr><td>1st</td><td>On or before June 15</td><td>15%</td></tr>
+        <tr><td>2nd</td><td>On or before Sep 15</td><td>45%</td></tr>
+        <tr><td>3rd</td><td>On or before Dec 15</td><td>75%</td></tr>
+        <tr><td>4th</td><td>On or before March 15</td><td>100%</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="tip-box">
+    <span class="tip-icon">💡</span>
+    <div class="tip-text"><strong>Advance Tax: 15% by Jun 15 · 45% by Sep 15 · 75% by Dec 15 · 100% by Mar 15</strong></div>
+  </div>
+
+  <div class="solved-section-title">🧮 Solved Advance Tax Problems</div>
+  <div class="solved"><div class="q">Q1: Estimated total income = ₹80,00,000. Find advance tax liability.</div><div class="a">✅ Tax: ₹2,50,000@5%=₹12,500 + ₹5,00,000@20%=₹1,00,000 + ₹70,00,000@30%=₹21,00,000 = ₹22,12,500. Add 4% Cess = ₹88,500 → Total Tax = <strong>₹23,01,000</strong>. This equals Advance Tax Liability (assuming no TDS).</div></div>
+  <div class="solved"><div class="q">Q2: Actual tax = ₹12,50,000. TDS = ₹25,000. Advance tax paid = ₹10,00,000.</div><div class="a">✅ Balance = 12,50,000 − 25,000 − 10,00,000 = <strong>₹2,25,000</strong></div></div>
+  <div class="solved"><div class="q">Q3: Estimated total income = ₹4,30,000. Compute advance tax.</div><div class="a">✅ Tax = (4,30,000−2,50,000)×5% = ₹9,000. Below ₹10,000 threshold → <strong>No advance tax payable</strong></div></div>
+</section>
+
+<!-- UNIT 3 -->
+<section id="unit3" class="section searchable">
+  <div class="section-header">
+    <div class="section-icon" style="background:#fde8e8">📕</div>
+    <span class="section-title">Unit 3 — Scope of Income</span>
+  </div>
+
+  <div class="card">
+    <h3>3 Types of Indian Income</h3>
+    <ol>
+      <li><strong>Income received in India:</strong> Reaches taxpayer first time in India (e.g., Salary credited to Mumbai bank for work in Dubai).</li>
+      <li><strong>Income deemed to be received in India:</strong>
+        <ul>
+          <li>Employee PF contribution > 12% of salary</li>
+          <li>Interest credited to recognized PF > 9.5%</li>
+          <li>Government contribution to NPS</li>
+        </ul>
+      </li>
+      <li><strong>Income accrued or arised in India:</strong> Source of income is in India, even if received outside.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h3>Scope Table</h3>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Income Type</th><th>ROR</th><th>RBNOR</th><th>NR</th></tr>
+        <tr><td>Received in India</td><td>✓</td><td>✓</td><td>✓</td></tr>
+        <tr><td>Deemed received</td><td>✓</td><td>✓</td><td>✓</td></tr>
+        <tr><td>Accrued in India</td><td>✓</td><td>✓</td><td>✓</td></tr>
+        <tr><td>Indian Income (foreign-source, India-controlled)</td><td>✓</td><td>✓</td><td>✗</td></tr>
+        <tr><td>Foreign Income (not taxable)</td><td>✓</td><td>✗</td><td>✗</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="solved-section-title">🧮 Solved Scope Classification</div>
+  <div class="solved"><div class="q">Q1: Salary in Singapore bank, ₹50k later transferred to India bank.</div><div class="a">✅ Not taxable — foreign income, not received first in India.</div></div>
+  <div class="solved"><div class="q">Q2: Mr. Ronaldo receives salary directly in Delhi bank for services abroad.</div><div class="a">✅ <strong>Income received in India.</strong></div></div>
+  <div class="solved"><div class="q">Q3: PF Salary ₹8,00,000. Employee transfers 15% to PF.</div><div class="a">✅ 15% of 8L = ₹1,20,000. 12% limit = ₹96,000. Deemed income = <strong>₹24,000</strong></div></div>
+</section>
+
+<!-- MEMORY TRICKS -->
+<section id="memory-tricks" class="section searchable">
+  <div class="section-header">
+    <div class="section-icon" style="background:#fff9e6">🧠</div>
+    <span class="section-title">Memory Tricks</span>
+  </div>
+
+  <div class="card memory">
+    <h3>5 Heads of Income = SHIP 🚢</h3>
+    <p><strong>S</strong> — Salary</p>
+    <p><strong>H</strong> — House Property</p>
+    <p><strong>I</strong> — Income from Business/Profession (PGBP)</p>
+    <p><strong>P</strong> — Profit (Capital Gains)</p>
+    <p><strong>S</strong> — Sources (Other)</p>
+  </div>
+
+  <div class="card memory">
+    <h3>8 Types of Person = HCAA 👥</h3>
+    <p><strong>H</strong> — HUF</p>
+    <p><strong>C</strong> — Company</p>
+    <p><strong>A</strong> — AOP (Association)</p>
+    <p><strong>A</strong> — Artificial Juridical</p>
+    <p><em>+ Individual, Firm, BOI, Local Authority</em></p>
+  </div>
+
+  <div class="card memory">
+    <h3>Days to Remember 📅</h3>
+    <p><strong>182 days:</strong> Resident (basic rule)</p>
+    <p><strong>60 + 365 days:</strong> Alternate Resident condition</p>
+    <p><strong>730 days in 7 yrs:</strong> ROR condition</p>
+    <p><strong>2 out of 10 yrs:</strong> ROR condition</p>
+  </div>
+
+  <div class="tip-box">
+    <span class="tip-icon">💡</span>
+    <div class="tip-text"><strong>Advance Tax Mnemonic: "15-45-75-100" → Jun · Sep · Dec · Mar</strong></div>
+  </div>
+</section>
+
+<!-- TEMPLATES -->
+<section id="template-answers" class="section searchable">
+  <div class="section-header">
+    <div class="section-icon" style="background:#e8faf0">📝</div>
+    <span class="section-title">Template Answers — All Units</span>
+  </div>
+
+  <div class="tip-box">
+    <span class="tip-icon">⚠️</span>
+    <div class="tip-text"><strong>Exam tip:</strong> Always start with the relevant Section number, show all workings step-by-step, and end with a clear bold conclusion. Marks are awarded for method, not just answer.</div>
+  </div>
+
+  <!-- UNIT 1 TEMPLATES -->
+  <div class="solved-section-title">📘 UNIT 1 — Introduction & Basic Concepts</div>
+
+  <div class="card template">
+    <h3>T1. Define Tax & Explain Types</h3>
+    <p><em>Opening line:</em> "Tax is a compulsory financial charge imposed by the government on individuals, businesses, goods or services to generate revenue for public expenditure."</p>
+    <p style="margin-top:8px"><strong>Direct Tax:</strong> The burden of tax falls on the same person who pays it. It cannot be shifted. Example: Income Tax.</p>
+    <p style="margin-top:6px"><strong>Indirect Tax:</strong> The burden of tax can be shifted to another person. Example: GST — the seller pays but recovers it from the buyer.</p>
+    <p style="margin-top:8px"><em>Conclusion:</em> "Thus, Income Tax is a direct tax governed by the Income Tax Act, 1961."</p>
+  </div>
+
+  <div class="card template">
+    <h3>T2. Explain the 5 Sources / Components of Income Tax Law</h3>
+    <p><em>Opening:</em> "The Income Tax law in India is derived from the following five sources:"</p>
+    <ol style="margin-top:8px;padding-left:18px">
+      <li style="margin-bottom:6px"><strong>Income Tax Act, 1961</strong> — The primary legislation containing 298 sections.</li>
+      <li style="margin-bottom:6px"><strong>Finance Act</strong> — Passed every year on February 1 to prescribe tax rates.</li>
+      <li style="margin-bottom:6px"><strong>Income Tax Rules, 1962</strong> — Implementation procedures; ITR filing by July 8.</li>
+      <li style="margin-bottom:6px"><strong>Circulars & Notifications</strong> — Issued by CBDT under the Ministry of Finance.</li>
+      <li style="margin-bottom:6px"><strong>Court Decisions</strong> — Judgments of Supreme Court (apex) and High Courts are binding.</li>
+    </ol>
+    <p style="margin-top:8px"><em>Conclusion:</em> "Together, these sources form a comprehensive framework for income tax administration in India."</p>
+  </div>
+
+  <div class="card template">
+    <h3>T3. Explain Section 4 — Charging Section</h3>
+    <p><em>Opening:</em> "Section 4 of the Income Tax Act, 1961 is the charging section. It answers three fundamental questions:"</p>
+    <ul style="margin-top:8px;padding-left:18px">
+      <li style="margin-bottom:6px"><strong>From whom?</strong> — Tax is charged on every "Person" as defined under Section 2(31).</li>
+      <li style="margin-bottom:6px"><strong>On what?</strong> — Tax is charged on "Income" earned during the Previous Year.</li>
+      <li style="margin-bottom:6px"><strong>At what rate?</strong> — At rates prescribed by the Finance Act of the relevant Assessment Year.</li>
+    </ul>
+    <p style="margin-top:8px"><em>Conclusion:</em> "Thus, Section 4 forms the backbone of income tax liability in India."</p>
+  </div>
+
+  <div class="card template">
+    <h3>T4. Define "Person" under Section 2(31)</h3>
+    <p><em>Opening:</em> "According to Section 2(31) of the Income Tax Act, 1961, the term 'Person' includes the following eight categories:"</p>
+    <ol style="margin-top:8px;padding-left:18px">
+      <li>Individual</li>
+      <li>Hindu Undivided Family (HUF)</li>
+      <li>Partnership Firm</li>
+      <li>Company</li>
+      <li>Association of Persons (AOP)</li>
+      <li>Body of Individuals (BOI)</li>
+      <li>Local Authority</li>
+      <li>Artificial Juridical Person (e.g., idol/deity)</li>
+    </ol>
+    <p style="margin-top:8px"><em>Conclusion:</em> "The definition is inclusive and wide to ensure no taxable entity escapes the tax net."</p>
+  </div>
+
+  <div class="card template">
+    <h3>T5. Distinguish Previous Year (PY) vs Assessment Year (AY)</h3>
+    <div class="table-wrap" style="margin:10px 0">
+      <table>
+        <tr><th>Basis</th><th>Previous Year</th><th>Assessment Year</th></tr>
+        <tr><td>Meaning</td><td>Year income is EARNED</td><td>Year tax is PAID</td></tr>
+        <tr><td>Period</td><td>April 1 to March 31</td><td>Follows PY immediately</td></tr>
+        <tr><td>Also called</td><td>Financial Year</td><td>Tax Year</td></tr>
+        <tr><td>Example</td><td>2025–26</td><td>2026–27</td></tr>
+      </table>
+    </div>
+    <p><em>Conclusion:</em> "In general, tax on income of PY is assessed and paid in AY. Last date to file return is 31st July of AY."</p>
+  </div>
+
+  <div class="card template">
+    <h3>T6. Define Assessee — Section 2(7)</h3>
+    <p><em>Opening:</em> "According to Section 2(7), 'Assessee' means a person by whom tax or any other sum is payable under the Act. There are three types:"</p>
+    <ul style="margin-top:8px;padding-left:18px">
+      <li style="margin-bottom:6px"><strong>Ordinary Assessee:</strong> Any person liable to pay tax, interest, or fine under the Act.</li>
+      <li style="margin-bottom:6px"><strong>Deemed Assessee:</strong> A person who is legally obligated to pay tax on behalf of another (e.g., legal representative of a deceased person).</li>
+      <li style="margin-bottom:6px"><strong>Assessee in Default:</strong> A person who fails to fulfil a statutory obligation such as deducting TDS.</li>
+    </ul>
+    <p style="margin-top:8px"><em>Key distinction:</em> "Every assessee is a person, but every person is not necessarily an assessee."</p>
+  </div>
+
+  <div class="card template">
+    <h3>T7. Compute Tax Liability — Standard Format</h3>
+    <p><em>Format to write in exam:</em></p>
+    <div class="table-wrap" style="margin:10px 0">
+      <table>
+        <tr><th>Income Slab</th><th>Amount</th><th>Rate</th><th>Tax</th></tr>
+        <tr><td>Up to ₹2,50,000</td><td>₹2,50,000</td><td>NIL</td><td>₹0</td></tr>
+        <tr><td>₹2,50,001 – ₹5,00,000</td><td>₹2,50,000</td><td>5%</td><td>₹12,500</td></tr>
+        <tr><td>₹5,00,001 – ₹10,00,000</td><td>₹5,00,000</td><td>20%</td><td>₹1,00,000</td></tr>
+        <tr><td>Above ₹10,00,000</td><td>Balance</td><td>30%</td><td>30% × balance</td></tr>
+        <tr><td colspan="3"><strong>Total Tax</strong></td><td><strong>Sum above</strong></td></tr>
+        <tr><td colspan="3">Add: Surcharge (if applicable)</td><td>—</td></tr>
+        <tr><td colspan="3">Add: Health & Education Cess @ 4%</td><td>4% of tax</td></tr>
+        <tr><td colspan="3"><strong>Net Tax Payable</strong></td><td><strong>Final</strong></td></tr>
+      </table>
+    </div>
+    <p><em>Note:</em> Always mention Rebate u/s 87A if total income ≤ ₹5,00,000 (rebate = tax paid, so net tax = ₹0 in old regime).</p>
+  </div>
+
+  <!-- UNIT 2 TEMPLATES -->
+  <div class="solved-section-title">📗 UNIT 2 — Residential Status, PAN & TDS</div>
+
+  <div class="card template">
+    <h3>T8. Determine Residential Status — Standard Format</h3>
+    <p><em>Opening:</em> "According to Section 6 of the Income Tax Act, 1961, the residential status of an individual for PY 2025-26 is determined as follows:"</p>
+    <p style="margin-top:10px"><strong>Step 1 — Count days in India during PY:</strong></p>
+    <p>List each month: Apr(X) + May(X) + Jun(X)... = Total days</p>
+    <p style="margin-top:8px"><strong>Step 2 — Apply Basic Conditions:</strong></p>
+    <ul style="padding-left:18px;margin-top:4px">
+      <li>Condition 1: ≥ 182 days in PY → Resident ✓ / ✗</li>
+      <li>Condition 2: ≥ 60 days in PY AND ≥ 365 days in preceding 4 years → Resident ✓ / ✗</li>
+    </ul>
+    <p style="margin-top:8px"><strong>Step 3 — Conclude Resident / Non-Resident:</strong></p>
+    <p>If either condition satisfied → <strong>Resident</strong>. If neither → <strong>Non-Resident</strong>.</p>
+    <p style="margin-top:8px"><strong>Step 4 — If Resident, check ROR/RBNOR:</strong></p>
+    <ul style="padding-left:18px;margin-top:4px">
+      <li>Resident in India in 2 out of 10 preceding PYs? Y/N</li>
+      <li>In India for 730+ days in 7 preceding PYs? Y/N</li>
+    </ul>
+    <p style="margin-top:8px"><em>If BOTH satisfied → <strong>ROR</strong>. If either/both not satisfied → <strong>RBNOR</strong>.</em></p>
+    <p style="margin-top:8px"><em>Conclusion:</em> "Therefore, Mr. X is a [ROR / RBNOR / Non-Resident] for PY 2025-26."</p>
+  </div>
+
+  <div class="card template">
+    <h3>T9. Define PAN and Its Importance</h3>
+    <p><em>Opening:</em> "PAN stands for Permanent Account Number. It is a unique 10-character alpha-numeric identifier issued by the Income Tax Department to every taxpayer."</p>
+    <p style="margin-top:8px"><strong>Importance of PAN:</strong></p>
+    <ul style="padding-left:18px;margin-top:4px">
+      <li>Links all financial transactions of an assessee to the Income Tax Department.</li>
+      <li>Mandatory for filing Income Tax Returns.</li>
+      <li>Required for opening bank accounts, investing in mutual funds, property transactions above ₹5 lakh.</li>
+      <li>Prevents tax evasion by tracking high-value transactions.</li>
+    </ul>
+    <p style="margin-top:8px"><em>Conclusion:</em> "PAN serves as the universal identification number for all tax-related activities in India."</p>
+  </div>
+
+  <div class="card template">
+    <h3>T10. Explain TDS — Tax Deducted at Source</h3>
+    <p><em>Opening:</em> "TDS stands for Tax Deducted at Source. It is a mechanism under the Income Tax Act whereby tax is deducted at the point of payment itself, in the Previous Year."</p>
+    <p style="margin-top:8px"><strong>Key Parties:</strong></p>
+    <ul style="padding-left:18px;margin-top:4px">
+      <li><strong>Deductor:</strong> The person making the payment who deducts TDS (Payer).</li>
+      <li><strong>Deductee:</strong> The person receiving the payment from whose income TDS is deducted (Payee).</li>
+    </ul>
+    <p style="margin-top:8px"><strong>TDS is applicable on:</strong> Salary, Interest, Rent, Commission, Contract payments, Lottery/game winnings.</p>
+    <p style="margin-top:8px"><strong>Computation format:</strong></p>
+    <p>Gross Payment = ₹ ____</p>
+    <p>TDS @ ___% = ₹ ____</p>
+    <p>Net Amount Paid to Deductee = ₹ ____ (Gross − TDS)</p>
+    <p style="margin-top:8px"><em>Conclusion:</em> "TDS ensures early collection of tax and reduces tax evasion by deducting tax at the source of income."</p>
+  </div>
+
+  <div class="card template">
+    <h3>T11. Compute Advance Tax Liability — Format</h3>
+    <p><em>Opening:</em> "Advance Tax is paid in installments during the Previous Year itself, under the motto 'Pay As You Earn'. It is applicable when estimated tax liability is ₹10,000 or more."</p>
+    <p style="margin-top:10px"><strong>Step 1:</strong> Estimate Total Income for PY.</p>
+    <p><strong>Step 2:</strong> Compute tax on estimated income using applicable slabs.</p>
+    <p><strong>Step 3:</strong> Deduct TDS already deducted.</p>
+    <p><strong>Step 4:</strong> Balance = Advance Tax Liability.</p>
+    <div class="table-wrap" style="margin:10px 0">
+      <table>
+        <tr><th>Installment</th><th>Due Date</th><th>% to be Paid</th></tr>
+        <tr><td>1st</td><td>On/before June 15</td><td>15% of advance tax</td></tr>
+        <tr><td>2nd</td><td>On/before Sep 15</td><td>45% (cumulative)</td></tr>
+        <tr><td>3rd</td><td>On/before Dec 15</td><td>75% (cumulative)</td></tr>
+        <tr><td>4th</td><td>On/before Mar 15</td><td>100% (cumulative)</td></tr>
+      </table>
+    </div>
+    <p><em>Note:</em> If estimated advance tax &lt; ₹10,000 → no advance tax required.</p>
+    <p style="margin-top:6px"><em>Conclusion:</em> "Total advance tax payable = Tax on estimated income − TDS."</p>
+  </div>
+
+  <!-- UNIT 3 TEMPLATES -->
+  <div class="solved-section-title">📕 UNIT 3 — Scope of Income</div>
+
+  <div class="card template">
+    <h3>T12. Explain the 3 Types of Indian Income</h3>
+    <p><em>Opening:</em> "The scope of taxable income is determined based on where it is received or accrued. There are three types of Indian income:"</p>
+    <ol style="margin-top:8px;padding-left:18px">
+      <li style="margin-bottom:8px"><strong>Income received in India:</strong> Income that reaches the taxpayer for the first time in India. Example: Salary of a Dubai-based employee credited to a Mumbai bank account.</li>
+      <li style="margin-bottom:8px"><strong>Income deemed to be received in India:</strong> Not actually received but treated as received by law. Examples:
+        <ul style="padding-left:16px;margin-top:4px">
+          <li>Employee's contribution to Recognised PF exceeding 12% of salary</li>
+          <li>Interest credited to Recognised PF exceeding 9.5%</li>
+          <li>Government's contribution to NPS</li>
+        </ul>
+      </li>
+      <li style="margin-bottom:8px"><strong>Income accrued or arising in India:</strong> Income whose source is in India even if it is received outside India. Example: Rent from property in India received in a foreign bank account.</li>
+    </ol>
+    <p><em>Conclusion:</em> "All three types of income are taxable for all three categories of residents — ROR, RBNOR, and Non-Resident."</p>
+  </div>
+
+  <div class="card template">
+    <h3>T13. Explain Scope of Total Income Based on Residential Status</h3>
+    <p><em>Opening:</em> "The scope of taxable income of an assessee depends on their residential status for the Previous Year."</p>
+    <div class="table-wrap" style="margin:10px 0">
+      <table>
+        <tr><th>Income Type</th><th>ROR</th><th>RBNOR</th><th>Non-Resident</th></tr>
+        <tr><td>Income received in India</td><td>Taxable</td><td>Taxable</td><td>Taxable</td></tr>
+        <tr><td>Income deemed received in India</td><td>Taxable</td><td>Taxable</td><td>Taxable</td></tr>
+        <tr><td>Income accrued/arising in India</td><td>Taxable</td><td>Taxable</td><td>Taxable</td></tr>
+        <tr><td>Foreign income (India-controlled)</td><td>Taxable</td><td>Taxable</td><td>Not Taxable</td></tr>
+        <tr><td>Foreign income (not India-controlled)</td><td>Taxable</td><td>Not Taxable</td><td>Not Taxable</td></tr>
+      </table>
+    </div>
+    <p><em>Key takeaway:</em></p>
+    <ul style="padding-left:18px;margin-top:4px">
+      <li><strong>ROR</strong> → Pays tax on global income (Indian + Foreign).</li>
+      <li><strong>RBNOR</strong> → Pays tax on Indian income + Foreign income from India-controlled business only.</li>
+      <li><strong>Non-Resident</strong> → Pays tax on Indian income only.</li>
+    </ul>
+    <p style="margin-top:8px"><em>Conclusion:</em> "Therefore, Mr. X being a [ROR/RBNOR/NR] is taxable on [specify which incomes]."</p>
+  </div>
+
+  <div class="card template">
+    <h3>T14. Classify an Income as Indian or Foreign — Problem Format</h3>
+    <p><em>Opening:</em> "To classify an income, we first identify where it is received and where it accrues."</p>
+    <p style="margin-top:8px"><strong>Step 1:</strong> Identify whether income is received in India or outside India.</p>
+    <p><strong>Step 2:</strong> Identify whether income accrues/arises in India or outside India.</p>
+    <p><strong>Step 3:</strong> Check if it falls under "deemed to be received" category.</p>
+    <p><strong>Step 4:</strong> Based on residential status, determine taxability.</p>
+    <p style="margin-top:8px"><em>Example answer format:</em> "The salary received in Delhi bank for services rendered in London — the income is <strong>received in India</strong>. Hence it is Indian income and taxable for all three categories of residents."</p>
+    <p style="margin-top:6px"><em>Conclusion:</em> "Since Mr. X is a [status], the above income is [taxable/not taxable] in India."</p>
+  </div>
+
+  <!-- GENERAL TEMPLATES -->
+  <div class="solved-section-title">📋 General Purpose Templates</div>
+
+  <div class="card template">
+    <h3>T15. Short Note — Any Topic (5 Marks Format)</h3>
+    <p><em>Structure to follow:</em></p>
+    <ul style="padding-left:18px;margin-top:8px">
+      <li style="margin-bottom:6px"><strong>Line 1 — Definition:</strong> Define the term with section reference if applicable.</li>
+      <li style="margin-bottom:6px"><strong>Lines 2–3 — Explanation:</strong> Explain 2–3 key features or rules.</li>
+      <li style="margin-bottom:6px"><strong>Lines 4–5 — Example:</strong> Give one relevant numerical or practical example.</li>
+      <li style="margin-bottom:6px"><strong>Last line — Conclusion:</strong> One line closing statement.</li>
+    </ul>
+    <p style="margin-top:8px"><em>Tip:</em> 5-mark answers should be 6–8 lines. Never write more than 10 lines for a 5-mark question.</p>
+  </div>
+
+  <div class="card template">
+    <h3>T16. Long Answer — Any Topic (10 Marks Format)</h3>
+    <p><em>Structure to follow:</em></p>
+    <ul style="padding-left:18px;margin-top:8px">
+      <li style="margin-bottom:6px"><strong>Introduction (2 lines):</strong> Define the concept and cite the relevant Act/Section.</li>
+      <li style="margin-bottom:6px"><strong>Body — Point 1:</strong> First major point with explanation and example.</li>
+      <li style="margin-bottom:6px"><strong>Body — Point 2:</strong> Second major point with explanation and example.</li>
+      <li style="margin-bottom:6px"><strong>Body — Point 3:</strong> Third major point (rules, exceptions, or comparisons).</li>
+      <li style="margin-bottom:6px"><strong>Table/Diagram:</strong> Include a comparison table or flowchart wherever possible — examiners reward visual presentation.</li>
+      <li style="margin-bottom:6px"><strong>Conclusion (2 lines):</strong> Summarise significance and close clearly.</li>
+    </ul>
+    <p style="margin-top:8px"><em>Tip:</em> 10-mark answers should cover 1.5–2 pages. Use headings, underlining, and numbering to improve readability and score.</p>
+  </div>
+
+  <div class="card template">
+    <h3>T17. Numerical Problem — Universal Format</h3>
+    <p><em>Step 1 — Write the given data clearly:</em></p>
+    <p style="padding-left:12px;margin-top:4px">Given: Income = ₹ ___, TDS Rate = ___%, etc.</p>
+    <p style="margin-top:8px"><em>Step 2 — State the formula or rule used:</em></p>
+    <p style="padding-left:12px;margin-top:4px">Formula: Tax = Gross Income × Rate / 100</p>
+    <p style="margin-top:8px"><em>Step 3 — Show calculation line by line:</em></p>
+    <p style="padding-left:12px;margin-top:4px">= ₹X × Y% = ₹Z</p>
+    <p style="margin-top:8px"><em>Step 4 — Write the final answer clearly, boxed or bold:</em></p>
+    <p style="padding-left:12px;margin-top:4px"><strong>∴ Net Amount = ₹ ____</strong></p>
+    <p style="margin-top:8px"><em>Tip:</em> Never skip steps even if the calculation looks simple. Examiners give step marks.</p>
+  </div>
+
+</section>
+
+<!-- MATH SHORTCUTS -->
+<section id="math-shortcuts" class="section searchable">
+  <div class="section-header">
+    <div class="section-icon" style="background:#eef0fd">🧮</div>
+    <span class="section-title">Math Shortcuts & Live Calculator</span>
+  </div>
+
+  <!-- ── TAX CALCULATION ── -->
+  <div class="solved-section-title">💰 Tax Calculation Shortcuts</div>
+
+  <div class="shortcut-formula">
+    <div class="sf-label">Shortcut #1 — Tax Slab Method</div>
+    <div class="sf-title">Slab-by-slab Tax Computation (Below 60)</div>
+    <div class="sf-highlight">
+      NIL on first ₹2,50,000 · 5% on next ₹2,50,000 · 20% on next ₹5,00,000 · 30% above ₹10,00,000
+    </div>
+    <div class="sf-steps">
+      <div class="sf-step">Fix max tax for each filled slab: ₹2,50,000×5% = <strong style="color:#a5b4fc">₹12,500</strong> · ₹5,00,000×20% = <strong style="color:#a5b4fc">₹1,00,000</strong></div>
+      <div class="sf-step">For income in top slab only, tax the excess: (Income − slab floor) × rate</div>
+      <div class="sf-step">Add all slab taxes. If total income ≤ ₹5L → deduct 87A rebate (up to ₹12,500)</div>
+      <div class="sf-step">Add Cess: Tax × 4% (Health & Education Cess)</div>
+    </div>
+    <div class="sf-body" style="margin-top:10px;padding:8px;background:rgba(255,255,255,0.06);border-radius:6px">
+      <strong style="color:#c4b5fd">Speed trick:</strong> Memorise these breakpoints →<br>
+      Income ₹5L = Tax ₹0 (87A wipes it) · ₹6L = ₹32,500 · ₹8L = ₹72,500 · ₹10L = ₹1,12,500 · ₹15L = ₹2,62,500
+    </div>
+  </div>
+
+  <div class="shortcut-trick">
+    <div class="st-label">⚡ 87A Rebate Rule</div>
+    <div class="st-body">
+      If total income ≤ ₹5,00,000 → subtract full tax (max ₹12,500) → <strong>Tax = ₹0</strong><br>
+      If total income > ₹5,00,000 → <strong>no rebate at all</strong>, pay full tax from slab.
+    </div>
+  </div>
+
+  <div class="shortcut-trick">
+    <div class="st-label">⚡ 4% Cess Shortcut</div>
+    <div class="st-body">
+      Cess = Tax × 0.04<br>
+      <strong>Quick calc:</strong> Tax ÷ 25 = Cess amount<br>
+      Total payable = Tax × 1.04
+    </div>
+  </div>
+
+  <div class="shortcut-formula">
+    <div class="sf-label">Shortcut #2 — Senior / Super Senior Slabs</div>
+    <div class="sf-title">Age-adjusted NIL slab floor</div>
+    <div class="sf-highlight">
+      &lt; 60 yrs → NIL up to ₹2.5L · 60–80 yrs → NIL up to ₹3L · &gt; 80 yrs → NIL up to ₹5L, skip 5% slab
+    </div>
+    <div class="sf-body" style="margin-top:10px">
+      <strong style="color:#c4b5fd">Tip:</strong> Super senior (80+) has NO 5% slab — directly 20% from ₹5L to ₹10L. So for same ₹8L income, super senior saves ₹12,500 vs below-60.
+    </div>
+  </div>
+
+  <!-- ── RESIDENTIAL STATUS ── -->
+  <div class="solved-section-title">📅 Residential Status Day-Count Shortcuts</div>
+
+  <div class="shortcut-formula">
+    <div class="sf-label">Shortcut #3 — Day Counting</div>
+    <div class="sf-title">Count days in India in Previous Year</div>
+    <div class="sf-steps">
+      <div class="sf-step">Both arrival day AND departure day count as days in India.</div>
+      <div class="sf-step">For each month fully in India, just use the calendar days (Apr=30, May=31…)</div>
+      <div class="sf-step">For partial months: count from date to end of month (or start of month to date)</div>
+      <div class="sf-step">Total ≥ 182 → Resident (Condition 1 fulfilled automatically)</div>
+    </div>
+    <div class="sf-highlight">Apr=30 · May=31 · Jun=30 · Jul=31 · Aug=31 · Sep=30 · Oct=31 · Nov=30 · Dec=31 · Jan=31 · Feb=28 · Mar=31</div>
+  </div>
+
+  <div class="shortcut-trick">
+    <div class="st-label">⚡ Condition 2 Shortcut</div>
+    <div class="st-body">
+      Check TWO things simultaneously:<br>
+      ① Preceding 4 years total ≥ 365 days? <strong>AND</strong><br>
+      ② Current PY days ≥ 60?<br>
+      Both must be YES → Resident (even if PY alone &lt; 182)
+    </div>
+  </div>
+
+  <div class="shortcut-trick">
+    <div class="st-label">⚡ ROR Decision Tree</div>
+    <div class="st-body">
+      Resident? → Check ROR:<br>
+      ① Resident in 2+ of last 10 years? <strong>AND</strong><br>
+      ② 730+ days in India in last 7 years?<br>
+      Both YES → <strong>ROR</strong> · Any one NO → <strong>RBNOR</strong>
+    </div>
+  </div>
+
+  <!-- ── TDS ── -->
+  <div class="solved-section-title">🏦 TDS Calculation Shortcuts</div>
+
+  <div class="shortcut-formula">
+    <div class="sf-label">Shortcut #4 — TDS Formula</div>
+    <div class="sf-title">Three numbers from any TDS problem</div>
+    <div class="sf-highlight">TDS = Gross × Rate% · Net = Gross − TDS · Gross = Net ÷ (1 − Rate%)</div>
+    <div class="sf-steps">
+      <div class="sf-step"><strong style="color:#a5b4fc">Know Gross → TDS:</strong> Multiply by rate. ₹1,00,000 @ 10% = ₹10,000</div>
+      <div class="sf-step"><strong style="color:#a5b4fc">Know Net → Gross:</strong> Divide by (1 − rate). Net ₹90,000 @ 10% → Gross = ₹90,000 ÷ 0.9 = ₹1,00,000</div>
+      <div class="sf-step">For annual rent TDS: Monthly TDS = Annual Rent × Rate% ÷ 12</div>
+    </div>
+  </div>
+
+  <!-- ── ADVANCE TAX ── -->
+  <div class="solved-section-title">📆 Advance Tax Shortcuts</div>
+
+  <div class="shortcut-formula">
+    <div class="sf-label">Shortcut #5 — Advance Tax Installments</div>
+    <div class="sf-title">Cumulative % method — no separate calculation needed</div>
+    <div class="sf-highlight">15% by Jun 15 · 45% by Sep 15 · 75% by Dec 15 · 100% by Mar 15</div>
+    <div class="sf-steps">
+      <div class="sf-step">Compute total estimated tax for the year (after TDS deduction)</div>
+      <div class="sf-step">Each installment = (Cumulative % × Total Tax) − already paid in previous installments</div>
+      <div class="sf-step">Threshold: If total estimated tax &lt; ₹10,000 → NO advance tax needed</div>
+    </div>
+    <div class="sf-body" style="margin-top:10px;padding:8px;background:rgba(255,255,255,0.06);border-radius:6px">
+      <strong style="color:#c4b5fd">Memory:</strong> 15-45-75-100 → each installment adds exactly 30% (except first = 15%)
+    </div>
+  </div>
+
+  <div class="shortcut-trick">
+    <div class="st-label">⚡ Advance Tax Installment Amounts</div>
+    <div class="st-body">
+      1st (Jun): 15% of annual tax<br>
+      2nd (Sep): 30% of annual tax (45% cumulative − 15% already paid)<br>
+      3rd (Dec): 30% of annual tax (75% − 45%)<br>
+      4th (Mar): 25% of annual tax (100% − 75%)<br>
+      <strong>Each installment = cumulative% − previous cumulative%</strong>
+    </div>
+  </div>
+
+  <!-- ── PF DEEMED INCOME ── -->
+  <div class="solved-section-title">🏛️ PF Deemed Income Shortcut</div>
+
+  <div class="shortcut-formula">
+    <div class="sf-label">Shortcut #6 — PF Excess Contribution</div>
+    <div class="sf-title">Deemed income = Actual contribution − 12% of salary</div>
+    <div class="sf-highlight">Taxable PF = Employee Contribution − (Salary × 12%)</div>
+    <div class="sf-steps">
+      <div class="sf-step">Find 12% of basic salary (this is the exempt limit)</div>
+      <div class="sf-step">If actual contribution &gt; 12% → excess is deemed income, taxable</div>
+      <div class="sf-step">PF interest &gt; 9.5% on credit → that excess interest is also taxable</div>
+    </div>
+  </div>
+
+  <!-- ── LIVE CALCULATOR ── -->
+  <div class="solved-section-title">⚙️ Live Calculator</div>
+
+  <div class="calc-wrap">
+    <div class="calc-tabs">
+      <button class="calc-tab active" onclick="switchTab('tax',this)">💰 Tax</button>
+      <button class="calc-tab" onclick="switchTab('res',this)">📅 Res. Days</button>
+      <button class="calc-tab" onclick="switchTab('tds',this)">🏦 TDS</button>
+      <button class="calc-tab" onclick="switchTab('adv',this)">📆 Adv. Tax</button>
+    </div>
+
+    <!-- TAX PANEL -->
+    <div class="calc-panel active" id="panel-tax">
+      <div class="calc-field">
+        <label>Total Annual Income (₹)</label>
+        <input type="number" id="taxIncome" placeholder="e.g. 750000" inputmode="numeric">
+      </div>
+      <div class="calc-field">
+        <label>Age Category</label>
+        <select id="taxAge">
+          <option value="below60">Below 60 years</option>
+          <option value="senior">60–80 years (Senior)</option>
+          <option value="super">Above 80 years (Super Senior)</option>
+        </select>
+      </div>
+      <button class="calc-btn" onclick="calcTax()">Calculate Tax →</button>
+      <div class="calc-result" id="taxResult">
+        <div class="cr-title">Tax Breakdown</div>
+        <div id="taxLines"></div>
+        <div class="slab-bar" id="slabBar"></div>
+        <div class="slab-legend" id="slabLegend"></div>
+        <div class="cr-total" id="taxTotal"></div>
+      </div>
+    </div>
+
+    <!-- RESIDENTIAL DAYS PANEL -->
+    <div class="calc-panel" id="panel-res">
+      <p style="font-size:12.5px;color:var(--text2);margin-bottom:12px">Enter days spent in India for each month of Previous Year (April to March)</p>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px" id="monthGrid"></div>
+      <button class="calc-btn" onclick="calcDays()">Check Residential Status →</button>
+      <div class="calc-result" id="daysResult">
+        <div class="cr-title">Result</div>
+        <div id="daysLines"></div>
+        <div class="cr-total" id="daysTotal"></div>
+      </div>
+    </div>
+
+    <!-- TDS PANEL -->
+    <div class="calc-panel" id="panel-tds">
+      <div class="calc-field">
+        <label>Income Type</label>
+        <select id="tdsType" onchange="updateTdsRate()">
+          <option value="10">Salary / Interest / Commission (10%)</option>
+          <option value="30">Lottery / Game Winnings (30%)</option>
+          <option value="2">Contracted Payments (2%)</option>
+          <option value="custom">Custom Rate</option>
+        </select>
+      </div>
+      <div class="calc-field" id="customRateField" style="display:none">
+        <label>Custom TDS Rate (%)</label>
+        <input type="number" id="customRate" placeholder="e.g. 15" inputmode="decimal">
+      </div>
+      <div class="calc-field">
+        <label>Gross Amount (₹)</label>
+        <input type="number" id="tdsGross" placeholder="e.g. 100000" inputmode="numeric">
+      </div>
+      <button class="calc-btn" onclick="calcTds()">Calculate TDS →</button>
+      <div class="calc-result" id="tdsResult">
+        <div class="cr-title">TDS Breakdown</div>
+        <div id="tdsLines"></div>
+        <div class="cr-total" id="tdsTotal"></div>
+      </div>
+    </div>
+
+    <!-- ADVANCE TAX PANEL -->
+    <div class="calc-panel" id="panel-adv">
+      <div class="calc-field">
+        <label>Estimated Annual Tax (₹)</label>
+        <input type="number" id="advTax" placeholder="e.g. 1250000" inputmode="numeric">
+      </div>
+      <div class="calc-field">
+        <label>Less: TDS already deducted (₹)</label>
+        <input type="number" id="advTds" placeholder="e.g. 25000" inputmode="numeric">
+      </div>
+      <button class="calc-btn" onclick="calcAdv()">Get Installment Schedule →</button>
+      <div class="calc-result" id="advResult">
+        <div class="cr-title">Advance Tax Installments</div>
+        <div id="advLines"></div>
+        <div class="cr-total" id="advTotal"></div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- QUICK REVISION -->
+<section id="quick-revision" class="section searchable">
+  <div class="section-header">
+    <div class="section-icon" style="background:#eef0fd">⚡</div>
+    <span class="section-title">Quick Revision Numbers</span>
+  </div>
+
+  <div class="rev-grid">
+    <div class="rev-item"><strong>298</strong><span>Sections in IT Act</span></div>
+    <div class="rev-item"><strong>182</strong><span>Days for Resident</span></div>
+    <div class="rev-item"><strong>60 + 365</strong><span>Alternate Resident condition</span></div>
+    <div class="rev-item"><strong>730 & 7</strong><span>ROR condition (days & yrs)</span></div>
+    <div class="rev-item"><strong>2 / 10</strong><span>ROR condition (years)</span></div>
+    <div class="rev-item"><strong>12%</strong><span>PF Exempt limit</span></div>
+    <div class="rev-item"><strong>9.5%</strong><span>PF Interest exempt</span></div>
+    <div class="rev-item"><strong>₹10L / 30%</strong><span>Highest slab</span></div>
+  </div>
+</section>
+
+<!-- MY NOTES -->
+<section id="my-notes" class="section searchable">
+  <div class="section-header">
+    <div class="section-icon" style="background:#fff3e0">📝</div>
+    <span class="section-title">My Personal Notes</span>
+  </div>
+  
+  <div class="card" style="margin-bottom: 20px;">
+    <p style="margin-bottom: 10px;">Add your own custom notes or reminders here. They are saved automatically to your device.</p>
+    <textarea id="myNotesInput" placeholder="Type your notes here..." style="width: 100%; height: 150px; border: 1.5px solid var(--border); border-radius: 8px; padding: 12px; font-family: 'Inter', sans-serif; font-size: 14px; color: var(--text); background: var(--bg); resize: vertical; outline: none;"></textarea>
+    <div style="display: flex; justify-content: flex-end; margin-top: 10px;">
+      <button onclick="saveMyNotes()" class="calc-btn" style="width: auto; padding: 8px 16px;">Save Notes</button>
+    </div>
+    <div id="saveNotesStatus" style="color: var(--green); font-size: 12px; text-align: right; margin-top: 5px; height: 16px;"></div>
+  </div>
+</section>
+
+</main>
+
+<!-- BOTTOM NAV -->
+<nav class="bottomnav">
+  <a href="#home" class="bn-item active" data-nav="home">
+    <span class="bn-icon">🏠</span>
+    <span class="bn-label">Home</span>
+  </a>
+  <a href="#unit1" class="bn-item" data-nav="unit1">
+    <span class="bn-icon">📘</span>
+    <span class="bn-label">Unit 1</span>
+  </a>
+  <a href="#unit2-status" class="bn-item" data-nav="unit2-status">
+    <span class="bn-icon">📗</span>
+    <span class="bn-label">Status</span>
+  </a>
+  <a href="#unit2-pan-tds" class="bn-item" data-nav="unit2-pan-tds">
+    <span class="bn-icon">📙</span>
+    <span class="bn-label">TDS</span>
+  </a>
+  <a href="#template-answers" class="bn-item" data-nav="template-answers">
+    <span class="bn-icon">📝</span>
+    <span class="bn-label">Templates</span>
+  </a>
+  <a href="#math-shortcuts" class="bn-item" data-nav="math-shortcuts">
+    <span class="bn-icon">🧮</span>
+    <span class="bn-label">Shortcuts</span>
+  </a>
+  <a href="#quick-revision" class="bn-item" data-nav="quick-revision">
+    <span class="bn-icon">⚡</span>
+    <span class="bn-label">Revise</span>
+  </a>
+</nav>
+
+<script src="script.js"></script>
+</body>
+</html>
